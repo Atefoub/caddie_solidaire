@@ -25,3 +25,8 @@ function calculateTotal(items) {
 }
 
 console.log (calculateTotal(cart));
+
+// demandé par Julien en bonus
+
+const calculateTotalv2 = items => Number(items.reduce((t, { price, quantity }) => t + price * quantity * (quantity >= 5 ? 0.9 : 1), 0).toFixed(2));
+console.log(calculateTotalv2(cart));
